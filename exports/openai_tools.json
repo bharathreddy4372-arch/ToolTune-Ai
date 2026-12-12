@@ -1,0 +1,246 @@
+[
+  {
+    "type": "function",
+    "function": {
+      "name": "search_web",
+      "description": "Search the public internet and world wide web for current news, facts, Wikipedia articles, and public information. Use for external world queries. Do not use for searching internal company documents, uploaded files, private emails, or database records.",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "query": {
+            "type": "string",
+            "description": "The search query to look up on the web"
+          }
+        },
+        "required": [
+          "query"
+        ],
+        "additionalProperties": false
+      }
+    }
+  },
+  {
+    "type": "function",
+    "function": {
+      "name": "search_documents",
+      "description": "Search user-uploaded files, corporate documents, PDFs, internal handbooks, and policies. Use for queries regarding company files and uploaded attachments. Do not use for live web searches or structured database tables.",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "query": {
+            "type": "string",
+            "description": "Search query for internal documents and uploaded files"
+          },
+          "file_type": {
+            "type": "string",
+            "description": "Optional file extension like pdf, docx, txt"
+          }
+        },
+        "required": [
+          "query"
+        ],
+        "additionalProperties": false
+      }
+    }
+  },
+  {
+    "type": "function",
+    "function": {
+      "name": "query_database",
+      "description": "Execute structured SQL queries or relational data lookups against database tables (users, orders, analytics, billing). Use for tabular records and aggregated metrics. Do not use for freeform text document search or raw arithmetic.",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "sql_or_filter": {
+            "type": "string",
+            "description": "SQL query or structured filter criteria"
+          },
+          "table": {
+            "type": "string",
+            "description": "Target database table"
+          }
+        },
+        "required": [
+          "sql_or_filter"
+        ],
+        "additionalProperties": false
+      }
+    }
+  },
+  {
+    "type": "function",
+    "function": {
+      "name": "get_weather",
+      "description": "Retrieve current weather conditions, temperatures, forecasts, precipitation, and meteorological data for any specified city or coordinates. Do not use for general climate research articles.",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "location": {
+            "type": "string",
+            "description": "City name, zip code, or coordinates"
+          },
+          "days": {
+            "type": "integer",
+            "description": "Forecast horizon in days (default 1)"
+          }
+        },
+        "required": [
+          "location"
+        ],
+        "additionalProperties": false
+      }
+    }
+  },
+  {
+    "type": "function",
+    "function": {
+      "name": "get_calendar_events",
+      "description": "Inspect, view, and read existing meetings and scheduled events on the user's calendar. Use to check availability, upcoming appointments, or agenda details. Do NOT use to create, schedule, or modify calendar events.",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "start_date": {
+            "type": "string",
+            "description": "ISO start date or relative date like today"
+          },
+          "end_date": {
+            "type": "string",
+            "description": "ISO end date"
+          }
+        },
+        "required": [],
+        "additionalProperties": false
+      }
+    }
+  },
+  {
+    "type": "function",
+    "function": {
+      "name": "create_calendar_event",
+      "description": "Schedule and create a new calendar event, meeting, appointment, or focus block. Use when the user requests to book, schedule, or add an event. Do NOT use for checking or reading existing calendar events.",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "title": {
+            "type": "string",
+            "description": "Title or subject of the meeting"
+          },
+          "start_time": {
+            "type": "string",
+            "description": "ISO start date and time"
+          },
+          "end_time": {
+            "type": "string",
+            "description": "ISO end date and time"
+          },
+          "attendees": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            },
+            "description": "List of attendee emails"
+          }
+        },
+        "required": [
+          "title",
+          "start_time"
+        ],
+        "additionalProperties": false
+      }
+    }
+  },
+  {
+    "type": "function",
+    "function": {
+      "name": "send_email",
+      "description": "Compose and send an outgoing email message to designated recipients. Use when sending updates, replies, or notices. Do NOT use for searching through past emails or inbox messages.",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "recipient": {
+            "type": "string",
+            "description": "Recipient email address"
+          },
+          "subject": {
+            "type": "string",
+            "description": "Email subject header"
+          },
+          "body": {
+            "type": "string",
+            "description": "Plain text or HTML email body"
+          }
+        },
+        "required": [
+          "recipient",
+          "subject",
+          "body"
+        ],
+        "additionalProperties": false
+      }
+    }
+  },
+  {
+    "type": "function",
+    "function": {
+      "name": "search_email",
+      "description": "Search through received email messages, inbox, sent folder, and mail archives. Use to locate past emails, sender messages, or receipts received via email. Do NOT use for sending emails or searching uploaded local files.",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "query": {
+            "type": "string",
+            "description": "Search keywords, sender, or subject query"
+          },
+          "folder": {
+            "type": "string",
+            "description": "Folder to search in, e.g. inbox, archive, sent"
+          }
+        },
+        "required": [
+          "query"
+        ],
+        "additionalProperties": false
+      }
+    }
+  },
+  {
+    "type": "function",
+    "function": {
+      "name": "calculate",
+      "description": "Evaluate mathematical formulas, arithmetic computations (addition, multiplication, compound interest, tips, roots). Use purely for numeric math expressions. Do NOT use for querying database tables or counts.",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "expression": {
+            "type": "string",
+            "description": "Mathematical formula to evaluate"
+          }
+        },
+        "required": [
+          "expression"
+        ],
+        "additionalProperties": false
+      }
+    }
+  },
+  {
+    "type": "function",
+    "function": {
+      "name": "get_stock_price",
+      "description": "Retrieve current real-time market stock quotes, equity ticker prices, and financial valuations for listed companies (e.g. AAPL, MSFT, NVDA). Do NOT use for general company news articles or historical encyclopedia lookups.",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "symbol": {
+            "type": "string",
+            "description": "Stock ticker symbol, e.g. AAPL, MSFT, GOOG"
+          }
+        },
+        "required": [
+          "symbol"
+        ],
+        "additionalProperties": false
+      }
+    }
+  }
+]

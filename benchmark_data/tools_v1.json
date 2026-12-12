@@ -1,0 +1,228 @@
+{
+  "name": "Standard Agent Toolset",
+  "version": "1.0.0",
+  "description": "Baseline tool collection for assistant routing with known description ambiguities",
+  "tools": [
+    {
+      "id": "search_web",
+      "name": "search_web",
+      "description": "Search the web for information and facts.",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "query": {
+            "type": "string",
+            "description": "The search query to look up on the web"
+          }
+        },
+        "required": ["query"],
+        "additionalProperties": false
+      },
+      "category": "web",
+      "tags": ["search", "internet", "public"]
+    },
+    {
+      "id": "search_documents",
+      "name": "search_documents",
+      "description": "Search files and documents for information.",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "query": {
+            "type": "string",
+            "description": "Search query for internal documents and uploaded files"
+          },
+          "file_type": {
+            "type": "string",
+            "description": "Optional file extension like pdf, docx, txt"
+          }
+        },
+        "required": ["query"],
+        "additionalProperties": false
+      },
+      "category": "documents",
+      "tags": ["files", "pdf", "internal", "uploaded"]
+    },
+    {
+      "id": "query_database",
+      "name": "query_database",
+      "description": "Retrieve structured database records and data.",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "sql_or_filter": {
+            "type": "string",
+            "description": "SQL query or structured filter criteria"
+          },
+          "table": {
+            "type": "string",
+            "description": "Target database table"
+          }
+        },
+        "required": ["sql_or_filter"],
+        "additionalProperties": false
+      },
+      "category": "database",
+      "tags": ["sql", "records", "analytics", "tables"]
+    },
+    {
+      "id": "get_weather",
+      "name": "get_weather",
+      "description": "Get current weather or forecast for a location.",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "location": {
+            "type": "string",
+            "description": "City name, zip code, or coordinates"
+          },
+          "days": {
+            "type": "integer",
+            "description": "Forecast horizon in days (default 1)"
+          }
+        },
+        "required": ["location"],
+        "additionalProperties": false
+      },
+      "category": "weather",
+      "tags": ["forecast", "temperature", "climate"]
+    },
+    {
+      "id": "get_calendar_events",
+      "name": "get_calendar_events",
+      "description": "Manage and check calendar events.",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "start_date": {
+            "type": "string",
+            "description": "ISO start date or relative date like today"
+          },
+          "end_date": {
+            "type": "string",
+            "description": "ISO end date"
+          }
+        },
+        "required": [],
+        "additionalProperties": false
+      },
+      "category": "calendar",
+      "tags": ["calendar", "schedule", "meetings", "read"]
+    },
+    {
+      "id": "create_calendar_event",
+      "name": "create_calendar_event",
+      "description": "Add an event or meeting to the calendar.",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "title": {
+            "type": "string",
+            "description": "Title or subject of the meeting"
+          },
+          "start_time": {
+            "type": "string",
+            "description": "ISO start date and time"
+          },
+          "end_time": {
+            "type": "string",
+            "description": "ISO end date and time"
+          },
+          "attendees": {
+            "type": "array",
+            "items": {"type": "string"},
+            "description": "List of attendee emails"
+          }
+        },
+        "required": ["title", "start_time"],
+        "additionalProperties": false
+      },
+      "category": "calendar",
+      "tags": ["calendar", "schedule", "new", "write"]
+    },
+    {
+      "id": "send_email",
+      "name": "send_email",
+      "description": "Send an email message to recipients.",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "recipient": {
+            "type": "string",
+            "description": "Recipient email address"
+          },
+          "subject": {
+            "type": "string",
+            "description": "Email subject header"
+          },
+          "body": {
+            "type": "string",
+            "description": "Plain text or HTML email body"
+          }
+        },
+        "required": ["recipient", "subject", "body"],
+        "additionalProperties": false
+      },
+      "category": "email",
+      "tags": ["email", "communication", "outbox", "send"]
+    },
+    {
+      "id": "search_email",
+      "name": "search_email",
+      "description": "Search email inbox and messages.",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "query": {
+            "type": "string",
+            "description": "Search keywords, sender, or subject query"
+          },
+          "folder": {
+            "type": "string",
+            "description": "Folder to search in, e.g. inbox, archive, sent"
+          }
+        },
+        "required": ["query"],
+        "additionalProperties": false
+      },
+      "category": "email",
+      "tags": ["email", "inbox", "search", "read"]
+    },
+    {
+      "id": "calculate",
+      "name": "calculate",
+      "description": "Compute math expressions and numeric operations.",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "expression": {
+            "type": "string",
+            "description": "Mathematical formula to evaluate"
+          }
+        },
+        "required": ["expression"],
+        "additionalProperties": false
+      },
+      "category": "math",
+      "tags": ["arithmetic", "math", "numeric", "formula"]
+    },
+    {
+      "id": "get_stock_price",
+      "name": "get_stock_price",
+      "description": "Get market stock prices and financial tickers.",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "symbol": {
+            "type": "string",
+            "description": "Stock ticker symbol, e.g. AAPL, MSFT, GOOG"
+          }
+        },
+        "required": ["symbol"],
+        "additionalProperties": false
+      },
+      "category": "finance",
+      "tags": ["finance", "stocks", "ticker", "quotes"]
+    }
+  ]
+}

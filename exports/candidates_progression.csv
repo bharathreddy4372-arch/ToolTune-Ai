@@ -1,0 +1,5 @@
+candidate_id,iteration,status,val_accuracy,val_macro_accuracy,val_no_tool_accuracy,val_avg_latency_ms,val_avg_tokens,rejection_reason
+cand_baseline,0,baseline,87.5,88.0,100.0,58.09,555.5,
+cand_iter_1_var_1,1,promoted,95.0,94.67,100.0,58.09,555.9,
+cand_iter_1_var_2,1,evaluated,87.5,87.17,100.0,58.09,555.5,
+cand_iter_1_var_3,1,evaluated,92.5,92.17,100.0,58.09,555.7,

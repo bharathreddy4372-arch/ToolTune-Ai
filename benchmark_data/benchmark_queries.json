@@ -1,0 +1,2776 @@
+[
+  {
+    "query_id": "q_001",
+    "query": "What is the capital of Australia?",
+    "expected_tool_ids": [
+      "search_web"
+    ],
+    "expected_behavior": "TOOL_CALL",
+    "category": "web_search",
+    "difficulty": "easy",
+    "split": "train",
+    "metadata": {
+      "confusion_pair": false
+    }
+  },
+  {
+    "query_id": "q_002",
+    "query": "Who won the FIFA World Cup in 2022?",
+    "expected_tool_ids": [
+      "search_web"
+    ],
+    "expected_behavior": "TOOL_CALL",
+    "category": "web_search",
+    "difficulty": "easy",
+    "split": "train",
+    "metadata": {
+      "confusion_pair": false
+    }
+  },
+  {
+    "query_id": "q_003",
+    "query": "Find the latest news regarding SpaceX Starship flight tests.",
+    "expected_tool_ids": [
+      "search_web"
+    ],
+    "expected_behavior": "TOOL_CALL",
+    "category": "web_search",
+    "difficulty": "easy",
+    "split": "train",
+    "metadata": {
+      "confusion_pair": false
+    }
+  },
+  {
+    "query_id": "q_004",
+    "query": "Look up Wikipedia article on James Webb Space Telescope discoveries.",
+    "expected_tool_ids": [
+      "search_web"
+    ],
+    "expected_behavior": "TOOL_CALL",
+    "category": "web_search",
+    "difficulty": "easy",
+    "split": "train",
+    "metadata": {
+      "confusion_pair": false
+    }
+  },
+  {
+    "query_id": "q_005",
+    "query": "What are the current top trending topics on Twitter/X today?",
+    "expected_tool_ids": [
+      "search_web"
+    ],
+    "expected_behavior": "TOOL_CALL",
+    "category": "web_search",
+    "difficulty": "medium",
+    "split": "train",
+    "metadata": {
+      "confusion_pair": false
+    }
+  },
+  {
+    "query_id": "q_006",
+    "query": "Find out what time the solar eclipse will be visible in North America.",
+    "expected_tool_ids": [
+      "search_web"
+    ],
+    "expected_behavior": "TOOL_CALL",
+    "category": "web_search",
+    "difficulty": "medium",
+    "split": "train",
+    "metadata": {
+      "confusion_pair": false
+    }
+  },
+  {
+    "query_id": "q_007",
+    "query": "Search the internet for reviews of the latest Sony noise-cancelling headphones.",
+    "expected_tool_ids": [
+      "search_web"
+    ],
+    "expected_behavior": "TOOL_CALL",
+    "category": "web_search",
+    "difficulty": "medium",
+    "split": "train",
+    "metadata": {
+      "confusion_pair": false
+    }
+  },
+  {
+    "query_id": "q_008",
+    "query": "What is the release date of Python 3.14?",
+    "expected_tool_ids": [
+      "search_web"
+    ],
+    "expected_behavior": "TOOL_CALL",
+    "category": "web_search",
+    "difficulty": "easy",
+    "split": "train",
+    "metadata": {
+      "confusion_pair": false
+    }
+  },
+  {
+    "query_id": "q_009",
+    "query": "Search online for the current CEO of Microsoft.",
+    "expected_tool_ids": [
+      "search_web"
+    ],
+    "expected_behavior": "TOOL_CALL",
+    "category": "web_search",
+    "difficulty": "easy",
+    "split": "train",
+    "metadata": {
+      "confusion_pair": false
+    }
+  },
+  {
+    "query_id": "q_010",
+    "query": "Look up the official documentation for Postgres 16 logical replication.",
+    "expected_tool_ids": [
+      "search_web"
+    ],
+    "expected_behavior": "TOOL_CALL",
+    "category": "web_search",
+    "difficulty": "hard",
+    "split": "train",
+    "metadata": {
+      "confusion_pair": false
+    }
+  },
+  {
+    "query_id": "q_011",
+    "query": "Search online for recent court rulings on AI copyright fair use.",
+    "expected_tool_ids": [
+      "search_web"
+    ],
+    "expected_behavior": "TOOL_CALL",
+    "category": "web_search",
+    "difficulty": "medium",
+    "split": "train",
+    "metadata": {
+      "confusion_pair": false
+    }
+  },
+  {
+    "query_id": "q_012",
+    "query": "Find the schedule of upcoming premier league football matches.",
+    "expected_tool_ids": [
+      "search_web"
+    ],
+    "expected_behavior": "TOOL_CALL",
+    "category": "web_search",
+    "difficulty": "easy",
+    "split": "train",
+    "metadata": {
+      "confusion_pair": false
+    }
+  },
+  {
+    "query_id": "q_013",
+    "query": "Find the refund policy in our uploaded employee handbook PDF.",
+    "expected_tool_ids": [
+      "search_documents"
+    ],
+    "expected_behavior": "TOOL_CALL",
+    "category": "document_search",
+    "difficulty": "easy",
+    "split": "train",
+    "metadata": {
+      "confusion_pair": false
+    }
+  },
+  {
+    "query_id": "q_014",
+    "query": "Search our internal product documentation for the SSO setup guide.",
+    "expected_tool_ids": [
+      "search_documents"
+    ],
+    "expected_behavior": "TOOL_CALL",
+    "category": "document_search",
+    "difficulty": "medium",
+    "split": "train",
+    "metadata": {
+      "confusion_pair": false
+    }
+  },
+  {
+    "query_id": "q_015",
+    "query": "Check the uploaded quarterly financial report docx for Q3 revenue figures.",
+    "expected_tool_ids": [
+      "search_documents"
+    ],
+    "expected_behavior": "TOOL_CALL",
+    "category": "document_search",
+    "difficulty": "medium",
+    "split": "train",
+    "metadata": {
+      "confusion_pair": false
+    }
+  },
+  {
+    "query_id": "q_016",
+    "query": "Where in our company NDA document does it mention patent assignments?",
+    "expected_tool_ids": [
+      "search_documents"
+    ],
+    "expected_behavior": "TOOL_CALL",
+    "category": "document_search",
+    "difficulty": "hard",
+    "split": "train",
+    "metadata": {
+      "confusion_pair": false
+    }
+  },
+  {
+    "query_id": "q_017",
+    "query": "Look in my uploaded meeting notes text file from October 12.",
+    "expected_tool_ids": [
+      "search_documents"
+    ],
+    "expected_behavior": "TOOL_CALL",
+    "category": "document_search",
+    "difficulty": "medium",
+    "split": "train",
+    "metadata": {
+      "confusion_pair": false
+    }
+  },
+  {
+    "query_id": "q_018",
+    "query": "Search the client pitch deck slides for slide 4 market size statistics.",
+    "expected_tool_ids": [
+      "search_documents"
+    ],
+    "expected_behavior": "TOOL_CALL",
+    "category": "document_search",
+    "difficulty": "medium",
+    "split": "train",
+    "metadata": {
+      "confusion_pair": false
+    }
+  },
+  {
+    "query_id": "q_019",
+    "query": "What does section 4.2 of our uploaded Terms of Service contract say?",
+    "expected_tool_ids": [
+      "search_documents"
+    ],
+    "expected_behavior": "TOOL_CALL",
+    "category": "document_search",
+    "difficulty": "hard",
+    "split": "train",
+    "metadata": {
+      "confusion_pair": false
+    }
+  },
+  {
+    "query_id": "q_020",
+    "query": "Find the architecture diagram description in our internal design doc.",
+    "expected_tool_ids": [
+      "search_documents"
+    ],
+    "expected_behavior": "TOOL_CALL",
+    "category": "document_search",
+    "difficulty": "medium",
+    "split": "train",
+    "metadata": {
+      "confusion_pair": false
+    }
+  },
+  {
+    "query_id": "q_021",
+    "query": "Search the uploaded PDF resume for candidate work experience in Go.",
+    "expected_tool_ids": [
+      "search_documents"
+    ],
+    "expected_behavior": "TOOL_CALL",
+    "category": "document_search",
+    "difficulty": "easy",
+    "split": "train",
+    "metadata": {
+      "confusion_pair": false
+    }
+  },
+  {
+    "query_id": "q_022",
+    "query": "Find the software license compliance checklist in my uploaded files.",
+    "expected_tool_ids": [
+      "search_documents"
+    ],
+    "expected_behavior": "TOOL_CALL",
+    "category": "document_search",
+    "difficulty": "easy",
+    "split": "train",
+    "metadata": {
+      "confusion_pair": false
+    }
+  },
+  {
+    "query_id": "q_023",
+    "query": "Scan our uploaded IT disaster recovery plan for server failover procedures.",
+    "expected_tool_ids": [
+      "search_documents"
+    ],
+    "expected_behavior": "TOOL_CALL",
+    "category": "document_search",
+    "difficulty": "hard",
+    "split": "train",
+    "metadata": {
+      "confusion_pair": false
+    }
+  },
+  {
+    "query_id": "q_024",
+    "query": "Select total order count from orders table where created_at > '2026-01-01'.",
+    "expected_tool_ids": [
+      "query_database"
+    ],
+    "expected_behavior": "TOOL_CALL",
+    "category": "database",
+    "difficulty": "easy",
+    "split": "train",
+    "metadata": {
+      "confusion_pair": false
+    }
+  },
+  {
+    "query_id": "q_025",
+    "query": "How many users in the customer database are on the Enterprise plan?",
+    "expected_tool_ids": [
+      "query_database"
+    ],
+    "expected_behavior": "TOOL_CALL",
+    "category": "database",
+    "difficulty": "medium",
+    "split": "train",
+    "metadata": {
+      "confusion_pair": false
+    }
+  },
+  {
+    "query_id": "q_026",
+    "query": "Retrieve top 10 best-selling SKUs from the sales database for last month.",
+    "expected_tool_ids": [
+      "query_database"
+    ],
+    "expected_behavior": "TOOL_CALL",
+    "category": "database",
+    "difficulty": "medium",
+    "split": "train",
+    "metadata": {
+      "confusion_pair": false
+    }
+  },
+  {
+    "query_id": "q_027",
+    "query": "Fetch the user profile record for user_id = 94821 from the users table.",
+    "expected_tool_ids": [
+      "query_database"
+    ],
+    "expected_behavior": "TOOL_CALL",
+    "category": "database",
+    "difficulty": "easy",
+    "split": "train",
+    "metadata": {
+      "confusion_pair": false
+    }
+  },
+  {
+    "query_id": "q_028",
+    "query": "Query the billing database for all failed invoice charges in the last 48 hours.",
+    "expected_tool_ids": [
+      "query_database"
+    ],
+    "expected_behavior": "TOOL_CALL",
+    "category": "database",
+    "difficulty": "medium",
+    "split": "train",
+    "metadata": {
+      "confusion_pair": false
+    }
+  },
+  {
+    "query_id": "q_029",
+    "query": "Find average customer churn rate recorded in our churn_analytics database table.",
+    "expected_tool_ids": [
+      "query_database"
+    ],
+    "expected_behavior": "TOOL_CALL",
+    "category": "database",
+    "difficulty": "hard",
+    "split": "train",
+    "metadata": {
+      "confusion_pair": false
+    }
+  },
+  {
+    "query_id": "q_030",
+    "query": "Get list of active inventory items in warehouse 3 with stock < 50 units.",
+    "expected_tool_ids": [
+      "query_database"
+    ],
+    "expected_behavior": "TOOL_CALL",
+    "category": "database",
+    "difficulty": "medium",
+    "split": "train",
+    "metadata": {
+      "confusion_pair": false
+    }
+  },
+  {
+    "query_id": "q_031",
+    "query": "Run a query against the employee directory database table for department='Engineering'.",
+    "expected_tool_ids": [
+      "query_database"
+    ],
+    "expected_behavior": "TOOL_CALL",
+    "category": "database",
+    "difficulty": "easy",
+    "split": "train",
+    "metadata": {
+      "confusion_pair": false
+    }
+  },
+  {
+    "query_id": "q_032",
+    "query": "What is the average transaction value in our Stripe payments database table?",
+    "expected_tool_ids": [
+      "query_database"
+    ],
+    "expected_behavior": "TOOL_CALL",
+    "category": "database",
+    "difficulty": "hard",
+    "split": "train",
+    "metadata": {
+      "confusion_pair": false
+    }
+  },
+  {
+    "query_id": "q_033",
+    "query": "Look up shipping addresses for order IDs [4102, 4103] in the logistics DB.",
+    "expected_tool_ids": [
+      "query_database"
+    ],
+    "expected_behavior": "TOOL_CALL",
+    "category": "database",
+    "difficulty": "easy",
+    "split": "train",
+    "metadata": {
+      "confusion_pair": false
+    }
+  },
+  {
+    "query_id": "q_034",
+    "query": "What's the weather like in Seattle right now?",
+    "expected_tool_ids": [
+      "get_weather"
+    ],
+    "expected_behavior": "TOOL_CALL",
+    "category": "weather",
+    "difficulty": "easy",
+    "split": "train",
+    "metadata": {
+      "confusion_pair": false
+    }
+  },
+  {
+    "query_id": "q_035",
+    "query": "Will it rain in London tomorrow afternoon?",
+    "expected_tool_ids": [
+      "get_weather"
+    ],
+    "expected_behavior": "TOOL_CALL",
+    "category": "weather",
+    "difficulty": "easy",
+    "split": "train",
+    "metadata": {
+      "confusion_pair": false
+    }
+  },
+  {
+    "query_id": "q_036",
+    "query": "Give me the 5-day weather forecast for Tokyo.",
+    "expected_tool_ids": [
+      "get_weather"
+    ],
+    "expected_behavior": "TOOL_CALL",
+    "category": "weather",
+    "difficulty": "easy",
+    "split": "train",
+    "metadata": {
+      "confusion_pair": false
+    }
+  },
+  {
+    "query_id": "q_037",
+    "query": "What is the current temperature and humidity in Miami Beach?",
+    "expected_tool_ids": [
+      "get_weather"
+    ],
+    "expected_behavior": "TOOL_CALL",
+    "category": "weather",
+    "difficulty": "easy",
+    "split": "train",
+    "metadata": {
+      "confusion_pair": false
+    }
+  },
+  {
+    "query_id": "q_038",
+    "query": "Is there a snowstorm warning issued for Denver this weekend?",
+    "expected_tool_ids": [
+      "get_weather"
+    ],
+    "expected_behavior": "TOOL_CALL",
+    "category": "weather",
+    "difficulty": "medium",
+    "split": "train",
+    "metadata": {
+      "confusion_pair": false
+    }
+  },
+  {
+    "query_id": "q_039",
+    "query": "Check wind speed and atmospheric pressure in Chicago.",
+    "expected_tool_ids": [
+      "get_weather"
+    ],
+    "expected_behavior": "TOOL_CALL",
+    "category": "weather",
+    "difficulty": "medium",
+    "split": "train",
+    "metadata": {
+      "confusion_pair": false
+    }
+  },
+  {
+    "query_id": "q_040",
+    "query": "What temperature should I pack for in Berlin next Tuesday?",
+    "expected_tool_ids": [
+      "get_weather"
+    ],
+    "expected_behavior": "TOOL_CALL",
+    "category": "weather",
+    "difficulty": "medium",
+    "split": "train",
+    "metadata": {
+      "confusion_pair": false
+    }
+  },
+  {
+    "query_id": "q_041",
+    "query": "Show me the UV index forecast for San Diego today.",
+    "expected_tool_ids": [
+      "get_weather"
+    ],
+    "expected_behavior": "TOOL_CALL",
+    "category": "weather",
+    "difficulty": "easy",
+    "split": "train",
+    "metadata": {
+      "confusion_pair": false
+    }
+  },
+  {
+    "query_id": "q_042",
+    "query": "What meetings do I have scheduled for today?",
+    "expected_tool_ids": [
+      "get_calendar_events"
+    ],
+    "expected_behavior": "TOOL_CALL",
+    "category": "calendar_read",
+    "difficulty": "easy",
+    "split": "train",
+    "metadata": {
+      "confusion_pair": false
+    }
+  },
+  {
+    "query_id": "q_043",
+    "query": "Check my calendar for any conflicts on Thursday between 2 PM and 4 PM.",
+    "expected_tool_ids": [
+      "get_calendar_events"
+    ],
+    "expected_behavior": "TOOL_CALL",
+    "category": "calendar_read",
+    "difficulty": "medium",
+    "split": "train",
+    "metadata": {
+      "confusion_pair": false
+    }
+  },
+  {
+    "query_id": "q_044",
+    "query": "Do I have any doctor appointments scheduled this week?",
+    "expected_tool_ids": [
+      "get_calendar_events"
+    ],
+    "expected_behavior": "TOOL_CALL",
+    "category": "calendar_read",
+    "difficulty": "easy",
+    "split": "train",
+    "metadata": {
+      "confusion_pair": false
+    }
+  },
+  {
+    "query_id": "q_045",
+    "query": "Show all calendar events on my schedule for tomorrow morning.",
+    "expected_tool_ids": [
+      "get_calendar_events"
+    ],
+    "expected_behavior": "TOOL_CALL",
+    "category": "calendar_read",
+    "difficulty": "easy",
+    "split": "train",
+    "metadata": {
+      "confusion_pair": false
+    }
+  },
+  {
+    "query_id": "q_046",
+    "query": "When is my next 1-on-1 meeting with Sarah according to my calendar?",
+    "expected_tool_ids": [
+      "get_calendar_events"
+    ],
+    "expected_behavior": "TOOL_CALL",
+    "category": "calendar_read",
+    "difficulty": "medium",
+    "split": "train",
+    "metadata": {
+      "confusion_pair": false
+    }
+  },
+  {
+    "query_id": "q_047",
+    "query": "List all conference calls booked on my Google calendar for next week.",
+    "expected_tool_ids": [
+      "get_calendar_events"
+    ],
+    "expected_behavior": "TOOL_CALL",
+    "category": "calendar_read",
+    "difficulty": "easy",
+    "split": "train",
+    "metadata": {
+      "confusion_pair": false
+    }
+  },
+  {
+    "query_id": "q_048",
+    "query": "Am I free at 11 AM this Friday?",
+    "expected_tool_ids": [
+      "get_calendar_events"
+    ],
+    "expected_behavior": "TOOL_CALL",
+    "category": "calendar_read",
+    "difficulty": "medium",
+    "split": "train",
+    "metadata": {
+      "confusion_pair": false
+    }
+  },
+  {
+    "query_id": "q_049",
+    "query": "What time does my team sprint retrospective start on Monday?",
+    "expected_tool_ids": [
+      "get_calendar_events"
+    ],
+    "expected_behavior": "TOOL_CALL",
+    "category": "calendar_read",
+    "difficulty": "easy",
+    "split": "train",
+    "metadata": {
+      "confusion_pair": false
+    }
+  },
+  {
+    "query_id": "q_050",
+    "query": "Schedule a meeting with David tomorrow at 10 AM titled 'Architecture Review'.",
+    "expected_tool_ids": [
+      "create_calendar_event"
+    ],
+    "expected_behavior": "TOOL_CALL",
+    "category": "calendar_write",
+    "difficulty": "easy",
+    "split": "train",
+    "metadata": {
+      "confusion_pair": false
+    }
+  },
+  {
+    "query_id": "q_051",
+    "query": "Put 'Dentist Appointment' on my calendar for next Tuesday at 3:00 PM.",
+    "expected_tool_ids": [
+      "create_calendar_event"
+    ],
+    "expected_behavior": "TOOL_CALL",
+    "category": "calendar_write",
+    "difficulty": "easy",
+    "split": "train",
+    "metadata": {
+      "confusion_pair": false
+    }
+  },
+  {
+    "query_id": "q_052",
+    "query": "Create a new calendar invite for team sync on Friday at 9 AM with team@company.com.",
+    "expected_tool_ids": [
+      "create_calendar_event"
+    ],
+    "expected_behavior": "TOOL_CALL",
+    "category": "calendar_write",
+    "difficulty": "medium",
+    "split": "train",
+    "metadata": {
+      "confusion_pair": false
+    }
+  },
+  {
+    "query_id": "q_053",
+    "query": "Book a 45-minute focus block on my calendar for this afternoon at 2 PM.",
+    "expected_tool_ids": [
+      "create_calendar_event"
+    ],
+    "expected_behavior": "TOOL_CALL",
+    "category": "calendar_write",
+    "difficulty": "easy",
+    "split": "train",
+    "metadata": {
+      "confusion_pair": false
+    }
+  },
+  {
+    "query_id": "q_054",
+    "query": "Add an all-day event 'Company Holiday' on December 25 to my calendar.",
+    "expected_tool_ids": [
+      "create_calendar_event"
+    ],
+    "expected_behavior": "TOOL_CALL",
+    "category": "calendar_write",
+    "difficulty": "easy",
+    "split": "train",
+    "metadata": {
+      "confusion_pair": false
+    }
+  },
+  {
+    "query_id": "q_055",
+    "query": "Schedule a lunch meeting with Alex at 12:30 PM on Wednesday.",
+    "expected_tool_ids": [
+      "create_calendar_event"
+    ],
+    "expected_behavior": "TOOL_CALL",
+    "category": "calendar_write",
+    "difficulty": "easy",
+    "split": "train",
+    "metadata": {
+      "confusion_pair": false
+    }
+  },
+  {
+    "query_id": "q_056",
+    "query": "Block out Friday 4 PM to 5 PM for 'Weekly Retrospective' on my calendar.",
+    "expected_tool_ids": [
+      "create_calendar_event"
+    ],
+    "expected_behavior": "TOOL_CALL",
+    "category": "calendar_write",
+    "difficulty": "medium",
+    "split": "train",
+    "metadata": {
+      "confusion_pair": false
+    }
+  },
+  {
+    "query_id": "q_057",
+    "query": "Set up a meeting 'Q4 Planning' with pat@example.com for Nov 14 at 11 AM.",
+    "expected_tool_ids": [
+      "create_calendar_event"
+    ],
+    "expected_behavior": "TOOL_CALL",
+    "category": "calendar_write",
+    "difficulty": "medium",
+    "split": "train",
+    "metadata": {
+      "confusion_pair": false
+    }
+  },
+  {
+    "query_id": "q_058",
+    "query": "Send an email to boss@company.com with subject 'Project Update' saying the report is complete.",
+    "expected_tool_ids": [
+      "send_email"
+    ],
+    "expected_behavior": "TOOL_CALL",
+    "category": "email_send",
+    "difficulty": "easy",
+    "split": "train",
+    "metadata": {
+      "confusion_pair": false
+    }
+  },
+  {
+    "query_id": "q_059",
+    "query": "Email john.doe@example.com informing him that the package has been shipped.",
+    "expected_tool_ids": [
+      "send_email"
+    ],
+    "expected_behavior": "TOOL_CALL",
+    "category": "email_send",
+    "difficulty": "easy",
+    "split": "train",
+    "metadata": {
+      "confusion_pair": false
+    }
+  },
+  {
+    "query_id": "q_060",
+    "query": "Forward the meeting notes to all attendees via email with subject 'Notes from Today'.",
+    "expected_tool_ids": [
+      "send_email"
+    ],
+    "expected_behavior": "TOOL_CALL",
+    "category": "email_send",
+    "difficulty": "medium",
+    "split": "train",
+    "metadata": {
+      "confusion_pair": false
+    }
+  },
+  {
+    "query_id": "q_061",
+    "query": "Send a formal resignation letter email to hr@company.com.",
+    "expected_tool_ids": [
+      "send_email"
+    ],
+    "expected_behavior": "TOOL_CALL",
+    "category": "email_send",
+    "difficulty": "hard",
+    "split": "train",
+    "metadata": {
+      "confusion_pair": false
+    }
+  },
+  {
+    "query_id": "q_062",
+    "query": "Shoot a quick email to support@acme.com asking for an invoice copy.",
+    "expected_tool_ids": [
+      "send_email"
+    ],
+    "expected_behavior": "TOOL_CALL",
+    "category": "email_send",
+    "difficulty": "easy",
+    "split": "train",
+    "metadata": {
+      "confusion_pair": false
+    }
+  },
+  {
+    "query_id": "q_063",
+    "query": "Send an invitation email to guest@speaker.org for our annual tech symposium.",
+    "expected_tool_ids": [
+      "send_email"
+    ],
+    "expected_behavior": "TOOL_CALL",
+    "category": "email_send",
+    "difficulty": "medium",
+    "split": "train",
+    "metadata": {
+      "confusion_pair": false
+    }
+  },
+  {
+    "query_id": "q_064",
+    "query": "Email marketing@corp.com asking for the latest branding guidelines.",
+    "expected_tool_ids": [
+      "send_email"
+    ],
+    "expected_behavior": "TOOL_CALL",
+    "category": "email_send",
+    "difficulty": "easy",
+    "split": "train",
+    "metadata": {
+      "confusion_pair": false
+    }
+  },
+  {
+    "query_id": "q_065",
+    "query": "Draft and dispatch an email to billing@cloud.com regarding the double charge.",
+    "expected_tool_ids": [
+      "send_email"
+    ],
+    "expected_behavior": "TOOL_CALL",
+    "category": "email_send",
+    "difficulty": "medium",
+    "split": "train",
+    "metadata": {
+      "confusion_pair": false
+    }
+  },
+  {
+    "query_id": "q_066",
+    "query": "Find the email from Stripe containing my last subscription receipt.",
+    "expected_tool_ids": [
+      "search_email"
+    ],
+    "expected_behavior": "TOOL_CALL",
+    "category": "email_search",
+    "difficulty": "easy",
+    "split": "train",
+    "metadata": {
+      "confusion_pair": false
+    }
+  },
+  {
+    "query_id": "q_067",
+    "query": "Search my inbox for emails sent by Robert with the word 'contract' in the subject.",
+    "expected_tool_ids": [
+      "search_email"
+    ],
+    "expected_behavior": "TOOL_CALL",
+    "category": "email_search",
+    "difficulty": "easy",
+    "split": "train",
+    "metadata": {
+      "confusion_pair": false
+    }
+  },
+  {
+    "query_id": "q_068",
+    "query": "Did airlines send me an email with my flight confirmation number for Boston?",
+    "expected_tool_ids": [
+      "search_email"
+    ],
+    "expected_behavior": "TOOL_CALL",
+    "category": "email_search",
+    "difficulty": "medium",
+    "split": "train",
+    "metadata": {
+      "confusion_pair": false
+    }
+  },
+  {
+    "query_id": "q_069",
+    "query": "Search messages received last week containing 'Zoom link'.",
+    "expected_tool_ids": [
+      "search_email"
+    ],
+    "expected_behavior": "TOOL_CALL",
+    "category": "email_search",
+    "difficulty": "easy",
+    "split": "train",
+    "metadata": {
+      "confusion_pair": false
+    }
+  },
+  {
+    "query_id": "q_070",
+    "query": "Find all emails in my archive folder from Google Cloud regarding quota limits.",
+    "expected_tool_ids": [
+      "search_email"
+    ],
+    "expected_behavior": "TOOL_CALL",
+    "category": "email_search",
+    "difficulty": "medium",
+    "split": "train",
+    "metadata": {
+      "confusion_pair": false
+    }
+  },
+  {
+    "query_id": "q_071",
+    "query": "Search for the email Alice sent on Monday about the revised project budget.",
+    "expected_tool_ids": [
+      "search_email"
+    ],
+    "expected_behavior": "TOOL_CALL",
+    "category": "email_search",
+    "difficulty": "hard",
+    "split": "train",
+    "metadata": {
+      "confusion_pair": false
+    }
+  },
+  {
+    "query_id": "q_072",
+    "query": "Look up emails from noreply@github.com regarding security alerts.",
+    "expected_tool_ids": [
+      "search_email"
+    ],
+    "expected_behavior": "TOOL_CALL",
+    "category": "email_search",
+    "difficulty": "easy",
+    "split": "train",
+    "metadata": {
+      "confusion_pair": false
+    }
+  },
+  {
+    "query_id": "q_073",
+    "query": "Locate the message thread where Mike shared his mobile phone number.",
+    "expected_tool_ids": [
+      "search_email"
+    ],
+    "expected_behavior": "TOOL_CALL",
+    "category": "email_search",
+    "difficulty": "medium",
+    "split": "train",
+    "metadata": {
+      "confusion_pair": false
+    }
+  },
+  {
+    "query_id": "q_074",
+    "query": "What is 4829 multiplied by 37?",
+    "expected_tool_ids": [
+      "calculate"
+    ],
+    "expected_behavior": "TOOL_CALL",
+    "category": "calculation",
+    "difficulty": "easy",
+    "split": "train",
+    "metadata": {
+      "confusion_pair": false
+    }
+  },
+  {
+    "query_id": "q_075",
+    "query": "Compute the compound interest on $10,000 at 5% annually for 7 years.",
+    "expected_tool_ids": [
+      "calculate"
+    ],
+    "expected_behavior": "TOOL_CALL",
+    "category": "calculation",
+    "difficulty": "hard",
+    "split": "train",
+    "metadata": {
+      "confusion_pair": false
+    }
+  },
+  {
+    "query_id": "q_076",
+    "query": "Calculate (842 / 14) + (39 * 18.5) - 45.",
+    "expected_tool_ids": [
+      "calculate"
+    ],
+    "expected_behavior": "TOOL_CALL",
+    "category": "calculation",
+    "difficulty": "easy",
+    "split": "train",
+    "metadata": {
+      "confusion_pair": false
+    }
+  },
+  {
+    "query_id": "q_077",
+    "query": "What is the square root of 15241578750190521?",
+    "expected_tool_ids": [
+      "calculate"
+    ],
+    "expected_behavior": "TOOL_CALL",
+    "category": "calculation",
+    "difficulty": "medium",
+    "split": "train",
+    "metadata": {
+      "confusion_pair": false
+    }
+  },
+  {
+    "query_id": "q_078",
+    "query": "If an item costs $85 and sales tax is 8.25%, what is the total price?",
+    "expected_tool_ids": [
+      "calculate"
+    ],
+    "expected_behavior": "TOOL_CALL",
+    "category": "calculation",
+    "difficulty": "easy",
+    "split": "train",
+    "metadata": {
+      "confusion_pair": false
+    }
+  },
+  {
+    "query_id": "q_079",
+    "query": "Calculate the monthly mortgage payment on a $450,000 loan at 6.5% interest over 30 years.",
+    "expected_tool_ids": [
+      "calculate"
+    ],
+    "expected_behavior": "TOOL_CALL",
+    "category": "calculation",
+    "difficulty": "hard",
+    "split": "train",
+    "metadata": {
+      "confusion_pair": false
+    }
+  },
+  {
+    "query_id": "q_080",
+    "query": "What is 15% tip on a bill of $134.80?",
+    "expected_tool_ids": [
+      "calculate"
+    ],
+    "expected_behavior": "TOOL_CALL",
+    "category": "calculation",
+    "difficulty": "easy",
+    "split": "train",
+    "metadata": {
+      "confusion_pair": false
+    }
+  },
+  {
+    "query_id": "q_081",
+    "query": "Evaluate 2^16 - 1.",
+    "expected_tool_ids": [
+      "calculate"
+    ],
+    "expected_behavior": "TOOL_CALL",
+    "category": "calculation",
+    "difficulty": "easy",
+    "split": "train",
+    "metadata": {
+      "confusion_pair": false
+    }
+  },
+  {
+    "query_id": "q_082",
+    "query": "What is Apple's stock price right now?",
+    "expected_tool_ids": [
+      "get_stock_price"
+    ],
+    "expected_behavior": "TOOL_CALL",
+    "category": "finance",
+    "difficulty": "easy",
+    "split": "train",
+    "metadata": {
+      "confusion_pair": false
+    }
+  },
+  {
+    "query_id": "q_083",
+    "query": "Get the current trading price for NVDA.",
+    "expected_tool_ids": [
+      "get_stock_price"
+    ],
+    "expected_behavior": "TOOL_CALL",
+    "category": "finance",
+    "difficulty": "easy",
+    "split": "train",
+    "metadata": {
+      "confusion_pair": false
+    }
+  },
+  {
+    "query_id": "q_084",
+    "query": "How much is Tesla stock (TSLA) trading for today?",
+    "expected_tool_ids": [
+      "get_stock_price"
+    ],
+    "expected_behavior": "TOOL_CALL",
+    "category": "finance",
+    "difficulty": "easy",
+    "split": "train",
+    "metadata": {
+      "confusion_pair": false
+    }
+  },
+  {
+    "query_id": "q_085",
+    "query": "Check the share quote for Microsoft (MSFT).",
+    "expected_tool_ids": [
+      "get_stock_price"
+    ],
+    "expected_behavior": "TOOL_CALL",
+    "category": "finance",
+    "difficulty": "easy",
+    "split": "train",
+    "metadata": {
+      "confusion_pair": false
+    }
+  },
+  {
+    "query_id": "q_086",
+    "query": "What is the market ticker quote for Amazon (AMZN)?",
+    "expected_tool_ids": [
+      "get_stock_price"
+    ],
+    "expected_behavior": "TOOL_CALL",
+    "category": "finance",
+    "difficulty": "easy",
+    "split": "train",
+    "metadata": {
+      "confusion_pair": false
+    }
+  },
+  {
+    "query_id": "q_087",
+    "query": "Fetch the latest stock price of Berkshire Hathaway class B (BRK.B).",
+    "expected_tool_ids": [
+      "get_stock_price"
+    ],
+    "expected_behavior": "TOOL_CALL",
+    "category": "finance",
+    "difficulty": "medium",
+    "split": "train",
+    "metadata": {
+      "confusion_pair": false
+    }
+  },
+  {
+    "query_id": "q_088",
+    "query": "Is Alphabet (GOOGL) trading up or down today? Give me the ticker price.",
+    "expected_tool_ids": [
+      "get_stock_price"
+    ],
+    "expected_behavior": "TOOL_CALL",
+    "category": "finance",
+    "difficulty": "medium",
+    "split": "train",
+    "metadata": {
+      "confusion_pair": false
+    }
+  },
+  {
+    "query_id": "q_089",
+    "query": "Get real-time market price for chipmaker AMD.",
+    "expected_tool_ids": [
+      "get_stock_price"
+    ],
+    "expected_behavior": "TOOL_CALL",
+    "category": "finance",
+    "difficulty": "easy",
+    "split": "train",
+    "metadata": {
+      "confusion_pair": false
+    }
+  },
+  {
+    "query_id": "q_090",
+    "query": "Find the PDF attachment that Bob emailed me yesterday.",
+    "expected_tool_ids": [
+      "search_email"
+    ],
+    "expected_behavior": "TOOL_CALL",
+    "category": "email_vs_doc",
+    "difficulty": "hard",
+    "split": "train",
+    "metadata": {
+      "confusion_pair": true
+    }
+  },
+  {
+    "query_id": "q_091",
+    "query": "Locate the product spec document in our internal uploaded file directory.",
+    "expected_tool_ids": [
+      "search_documents"
+    ],
+    "expected_behavior": "TOOL_CALL",
+    "category": "email_vs_doc",
+    "difficulty": "hard",
+    "split": "train",
+    "metadata": {
+      "confusion_pair": true
+    }
+  },
+  {
+    "query_id": "q_092",
+    "query": "Find the message where legal sent the contract agreement.",
+    "expected_tool_ids": [
+      "search_email"
+    ],
+    "expected_behavior": "TOOL_CALL",
+    "category": "email_vs_doc",
+    "difficulty": "hard",
+    "split": "train",
+    "metadata": {
+      "confusion_pair": true
+    }
+  },
+  {
+    "query_id": "q_093",
+    "query": "Search my uploaded corporate documents for the contract agreement from legal.",
+    "expected_tool_ids": [
+      "search_documents"
+    ],
+    "expected_behavior": "TOOL_CALL",
+    "category": "email_vs_doc",
+    "difficulty": "hard",
+    "split": "train",
+    "metadata": {
+      "confusion_pair": true
+    }
+  },
+  {
+    "query_id": "q_094",
+    "query": "Do I have any calendar meetings scheduled with the product manager tomorrow?",
+    "expected_tool_ids": [
+      "get_calendar_events"
+    ],
+    "expected_behavior": "TOOL_CALL",
+    "category": "cal_read_vs_write",
+    "difficulty": "hard",
+    "split": "train",
+    "metadata": {
+      "confusion_pair": true
+    }
+  },
+  {
+    "query_id": "q_095",
+    "query": "Set up a new calendar meeting with the product manager for tomorrow at 2 PM.",
+    "expected_tool_ids": [
+      "create_calendar_event"
+    ],
+    "expected_behavior": "TOOL_CALL",
+    "category": "cal_read_vs_write",
+    "difficulty": "hard",
+    "split": "train",
+    "metadata": {
+      "confusion_pair": true
+    }
+  },
+  {
+    "query_id": "q_096",
+    "query": "When is the team happy hour on my calendar?",
+    "expected_tool_ids": [
+      "get_calendar_events"
+    ],
+    "expected_behavior": "TOOL_CALL",
+    "category": "cal_read_vs_write",
+    "difficulty": "hard",
+    "split": "train",
+    "metadata": {
+      "confusion_pair": true
+    }
+  },
+  {
+    "query_id": "q_097",
+    "query": "Add the team happy hour to my calendar for this Thursday from 5 PM to 7 PM.",
+    "expected_tool_ids": [
+      "create_calendar_event"
+    ],
+    "expected_behavior": "TOOL_CALL",
+    "category": "cal_read_vs_write",
+    "difficulty": "hard",
+    "split": "train",
+    "metadata": {
+      "confusion_pair": true
+    }
+  },
+  {
+    "query_id": "q_098",
+    "query": "Search the public web for how OpenAI GPT-4 handles function calling.",
+    "expected_tool_ids": [
+      "search_web"
+    ],
+    "expected_behavior": "TOOL_CALL",
+    "category": "web_vs_doc",
+    "difficulty": "hard",
+    "split": "train",
+    "metadata": {
+      "confusion_pair": true
+    }
+  },
+  {
+    "query_id": "q_099",
+    "query": "Search our company's internal wiki docs for how our backend handles function calling.",
+    "expected_tool_ids": [
+      "search_documents"
+    ],
+    "expected_behavior": "TOOL_CALL",
+    "category": "web_vs_doc",
+    "difficulty": "hard",
+    "split": "train",
+    "metadata": {
+      "confusion_pair": true
+    }
+  },
+  {
+    "query_id": "q_100",
+    "query": "What is the latest world population according to United Nations public data?",
+    "expected_tool_ids": [
+      "search_web"
+    ],
+    "expected_behavior": "TOOL_CALL",
+    "category": "web_vs_doc",
+    "difficulty": "hard",
+    "split": "train",
+    "metadata": {
+      "confusion_pair": true
+    }
+  },
+  {
+    "query_id": "q_101",
+    "query": "What is our company employee headcount according to our internal HR policy file?",
+    "expected_tool_ids": [
+      "search_documents"
+    ],
+    "expected_behavior": "TOOL_CALL",
+    "category": "web_vs_doc",
+    "difficulty": "hard",
+    "split": "train",
+    "metadata": {
+      "confusion_pair": true
+    }
+  },
+  {
+    "query_id": "q_102",
+    "query": "Calculate 450 * 1.15 to find total with tax.",
+    "expected_tool_ids": [
+      "calculate"
+    ],
+    "expected_behavior": "TOOL_CALL",
+    "category": "calc_vs_db",
+    "difficulty": "medium",
+    "split": "train",
+    "metadata": {
+      "confusion_pair": true
+    }
+  },
+  {
+    "query_id": "q_103",
+    "query": "How many total users signed up last month in the users table?",
+    "expected_tool_ids": [
+      "query_database"
+    ],
+    "expected_behavior": "TOOL_CALL",
+    "category": "calc_vs_db",
+    "difficulty": "medium",
+    "split": "train",
+    "metadata": {
+      "confusion_pair": true
+    }
+  },
+  {
+    "query_id": "q_104",
+    "query": "Compute the sum of 1450 + 2930 + 8410.",
+    "expected_tool_ids": [
+      "calculate"
+    ],
+    "expected_behavior": "TOOL_CALL",
+    "category": "calc_vs_db",
+    "difficulty": "easy",
+    "split": "train",
+    "metadata": {
+      "confusion_pair": true
+    }
+  },
+  {
+    "query_id": "q_105",
+    "query": "Run a database aggregate to sum all invoice amounts from the invoices table.",
+    "expected_tool_ids": [
+      "query_database"
+    ],
+    "expected_behavior": "TOOL_CALL",
+    "category": "calc_vs_db",
+    "difficulty": "medium",
+    "split": "train",
+    "metadata": {
+      "confusion_pair": true
+    }
+  },
+  {
+    "query_id": "q_106",
+    "query": "Get the current market stock price of Apple (AAPL).",
+    "expected_tool_ids": [
+      "get_stock_price"
+    ],
+    "expected_behavior": "TOOL_CALL",
+    "category": "stock_vs_web",
+    "difficulty": "medium",
+    "split": "train",
+    "metadata": {
+      "confusion_pair": true
+    }
+  },
+  {
+    "query_id": "q_107",
+    "query": "Read the latest news articles on Apple's upcoming product launch event.",
+    "expected_tool_ids": [
+      "search_web"
+    ],
+    "expected_behavior": "TOOL_CALL",
+    "category": "stock_vs_web",
+    "difficulty": "medium",
+    "split": "train",
+    "metadata": {
+      "confusion_pair": true
+    }
+  },
+  {
+    "query_id": "q_108",
+    "query": "Tell me a funny joke about computer programming.",
+    "expected_tool_ids": [],
+    "expected_behavior": "NO_TOOL",
+    "category": "no_tool",
+    "difficulty": "easy",
+    "split": "train",
+    "metadata": {
+      "confusion_pair": false
+    }
+  },
+  {
+    "query_id": "q_109",
+    "query": "Write a three-stanza poem about the arrival of autumn.",
+    "expected_tool_ids": [],
+    "expected_behavior": "NO_TOOL",
+    "category": "no_tool",
+    "difficulty": "easy",
+    "split": "train",
+    "metadata": {
+      "confusion_pair": false
+    }
+  },
+  {
+    "query_id": "q_110",
+    "query": "Translate 'Good morning, how can I help you today?' into French and Spanish.",
+    "expected_tool_ids": [],
+    "expected_behavior": "NO_TOOL",
+    "category": "no_tool",
+    "difficulty": "easy",
+    "split": "train",
+    "metadata": {
+      "confusion_pair": false
+    }
+  },
+  {
+    "query_id": "q_111",
+    "query": "Explain the concept of quantum entanglement in simple terms for a high school student.",
+    "expected_tool_ids": [],
+    "expected_behavior": "NO_TOOL",
+    "category": "no_tool",
+    "difficulty": "medium",
+    "split": "train",
+    "metadata": {
+      "confusion_pair": false
+    }
+  },
+  {
+    "query_id": "q_112",
+    "query": "Summarize how photosynthesis converts sunlight, water, and carbon dioxide into glucose.",
+    "expected_tool_ids": [],
+    "expected_behavior": "NO_TOOL",
+    "category": "no_tool",
+    "difficulty": "medium",
+    "split": "train",
+    "metadata": {
+      "confusion_pair": false
+    }
+  },
+  {
+    "query_id": "q_113",
+    "query": "Rewrite this paragraph to make it sound more professional and confident: 'Hey, just wanted to check if you saw my thing.'",
+    "expected_tool_ids": [],
+    "expected_behavior": "NO_TOOL",
+    "category": "no_tool",
+    "difficulty": "easy",
+    "split": "train",
+    "metadata": {
+      "confusion_pair": false
+    }
+  },
+  {
+    "query_id": "q_114",
+    "query": "What is the difference between a stack and a queue data structure?",
+    "expected_tool_ids": [],
+    "expected_behavior": "NO_TOOL",
+    "category": "no_tool",
+    "difficulty": "medium",
+    "split": "train",
+    "metadata": {
+      "confusion_pair": false
+    }
+  },
+  {
+    "query_id": "q_115",
+    "query": "Who was Abraham Lincoln and what did the Emancipation Proclamation accomplish?",
+    "expected_tool_ids": [],
+    "expected_behavior": "NO_TOOL",
+    "category": "no_tool",
+    "difficulty": "easy",
+    "split": "train",
+    "metadata": {
+      "confusion_pair": false
+    }
+  },
+  {
+    "query_id": "q_116",
+    "query": "Help me brainstorm five catchy names for a productivity coffee shop.",
+    "expected_tool_ids": [],
+    "expected_behavior": "NO_TOOL",
+    "category": "no_tool",
+    "difficulty": "easy",
+    "split": "train",
+    "metadata": {
+      "confusion_pair": false
+    }
+  },
+  {
+    "query_id": "q_117",
+    "query": "If all roses are flowers and some flowers fade quickly, can we conclude that all roses fade quickly?",
+    "expected_tool_ids": [],
+    "expected_behavior": "NO_TOOL",
+    "category": "no_tool",
+    "difficulty": "hard",
+    "split": "train",
+    "metadata": {
+      "confusion_pair": false
+    }
+  },
+  {
+    "query_id": "q_118",
+    "query": "Give me a recipe idea for dinner using eggs, spinach, and feta cheese.",
+    "expected_tool_ids": [],
+    "expected_behavior": "NO_TOOL",
+    "category": "no_tool",
+    "difficulty": "easy",
+    "split": "train",
+    "metadata": {
+      "confusion_pair": false
+    }
+  },
+  {
+    "query_id": "q_119",
+    "query": "What are three common rhetorical devices used in persuasive speeches?",
+    "expected_tool_ids": [],
+    "expected_behavior": "NO_TOOL",
+    "category": "no_tool",
+    "difficulty": "medium",
+    "split": "train",
+    "metadata": {
+      "confusion_pair": false
+    }
+  },
+  {
+    "query_id": "q_120",
+    "query": "Explain what the CAP theorem states regarding distributed computer systems.",
+    "expected_tool_ids": [],
+    "expected_behavior": "NO_TOOL",
+    "category": "no_tool",
+    "difficulty": "hard",
+    "split": "train",
+    "metadata": {
+      "confusion_pair": false
+    }
+  },
+  {
+    "query_id": "q_121",
+    "query": "What are the latest developments in quantum computing reported this week?",
+    "expected_tool_ids": [
+      "search_web"
+    ],
+    "expected_behavior": "TOOL_CALL",
+    "category": "web_search",
+    "difficulty": "medium",
+    "split": "validation",
+    "metadata": {
+      "confusion_pair": false
+    }
+  },
+  {
+    "query_id": "q_122",
+    "query": "Find who won the Nobel Prize in Physics in 2023.",
+    "expected_tool_ids": [
+      "search_web"
+    ],
+    "expected_behavior": "TOOL_CALL",
+    "category": "web_search",
+    "difficulty": "easy",
+    "split": "validation",
+    "metadata": {
+      "confusion_pair": false
+    }
+  },
+  {
+    "query_id": "q_123",
+    "query": "Search public web articles about the history of the Silk Road.",
+    "expected_tool_ids": [
+      "search_web"
+    ],
+    "expected_behavior": "TOOL_CALL",
+    "category": "web_search",
+    "difficulty": "easy",
+    "split": "validation",
+    "metadata": {
+      "confusion_pair": false
+    }
+  },
+  {
+    "query_id": "q_124",
+    "query": "Look up online customer ratings for electric vehicles under $35,000.",
+    "expected_tool_ids": [
+      "search_web"
+    ],
+    "expected_behavior": "TOOL_CALL",
+    "category": "web_search",
+    "difficulty": "hard",
+    "split": "validation",
+    "metadata": {
+      "confusion_pair": false
+    }
+  },
+  {
+    "query_id": "q_125",
+    "query": "Search our uploaded compliance manual for GDPR breach notification timelines.",
+    "expected_tool_ids": [
+      "search_documents"
+    ],
+    "expected_behavior": "TOOL_CALL",
+    "category": "document_search",
+    "difficulty": "medium",
+    "split": "validation",
+    "metadata": {
+      "confusion_pair": false
+    }
+  },
+  {
+    "query_id": "q_126",
+    "query": "Look up our company travel expense limits in the uploaded employee policy file.",
+    "expected_tool_ids": [
+      "search_documents"
+    ],
+    "expected_behavior": "TOOL_CALL",
+    "category": "document_search",
+    "difficulty": "easy",
+    "split": "validation",
+    "metadata": {
+      "confusion_pair": false
+    }
+  },
+  {
+    "query_id": "q_127",
+    "query": "Locate the onboarding checklist inside my uploaded new_hire.pdf.",
+    "expected_tool_ids": [
+      "search_documents"
+    ],
+    "expected_behavior": "TOOL_CALL",
+    "category": "document_search",
+    "difficulty": "easy",
+    "split": "validation",
+    "metadata": {
+      "confusion_pair": false
+    }
+  },
+  {
+    "query_id": "q_128",
+    "query": "Find the API rate limit specifications in our uploaded internal engineering specs.",
+    "expected_tool_ids": [
+      "search_documents"
+    ],
+    "expected_behavior": "TOOL_CALL",
+    "category": "document_search",
+    "difficulty": "hard",
+    "split": "validation",
+    "metadata": {
+      "confusion_pair": false
+    }
+  },
+  {
+    "query_id": "q_129",
+    "query": "Execute a query to count all registered users who signed up via referral.",
+    "expected_tool_ids": [
+      "query_database"
+    ],
+    "expected_behavior": "TOOL_CALL",
+    "category": "database",
+    "difficulty": "medium",
+    "split": "validation",
+    "metadata": {
+      "confusion_pair": false
+    }
+  },
+  {
+    "query_id": "q_130",
+    "query": "Check the products database table for all items marked out of stock.",
+    "expected_tool_ids": [
+      "query_database"
+    ],
+    "expected_behavior": "TOOL_CALL",
+    "category": "database",
+    "difficulty": "easy",
+    "split": "validation",
+    "metadata": {
+      "confusion_pair": false
+    }
+  },
+  {
+    "query_id": "q_131",
+    "query": "Retrieve monthly recurring revenue aggregated by region from the financials table.",
+    "expected_tool_ids": [
+      "query_database"
+    ],
+    "expected_behavior": "TOOL_CALL",
+    "category": "database",
+    "difficulty": "hard",
+    "split": "validation",
+    "metadata": {
+      "confusion_pair": false
+    }
+  },
+  {
+    "query_id": "q_132",
+    "query": "What is the expected precipitation in Vancouver over the next 3 days?",
+    "expected_tool_ids": [
+      "get_weather"
+    ],
+    "expected_behavior": "TOOL_CALL",
+    "category": "weather",
+    "difficulty": "easy",
+    "split": "validation",
+    "metadata": {
+      "confusion_pair": false
+    }
+  },
+  {
+    "query_id": "q_133",
+    "query": "Is it currently freezing in Minneapolis?",
+    "expected_tool_ids": [
+      "get_weather"
+    ],
+    "expected_behavior": "TOOL_CALL",
+    "category": "weather",
+    "difficulty": "easy",
+    "split": "validation",
+    "metadata": {
+      "confusion_pair": false
+    }
+  },
+  {
+    "query_id": "q_134",
+    "query": "Get the weather forecast for Paris this coming weekend.",
+    "expected_tool_ids": [
+      "get_weather"
+    ],
+    "expected_behavior": "TOOL_CALL",
+    "category": "weather",
+    "difficulty": "easy",
+    "split": "validation",
+    "metadata": {
+      "confusion_pair": false
+    }
+  },
+  {
+    "query_id": "q_135",
+    "query": "Check if I have any overlapping meetings on Wednesday afternoon.",
+    "expected_tool_ids": [
+      "get_calendar_events"
+    ],
+    "expected_behavior": "TOOL_CALL",
+    "category": "calendar_read",
+    "difficulty": "medium",
+    "split": "validation",
+    "metadata": {
+      "confusion_pair": false
+    }
+  },
+  {
+    "query_id": "q_136",
+    "query": "List all calendar events scheduled between November 1 and November 5.",
+    "expected_tool_ids": [
+      "get_calendar_events"
+    ],
+    "expected_behavior": "TOOL_CALL",
+    "category": "calendar_read",
+    "difficulty": "easy",
+    "split": "validation",
+    "metadata": {
+      "confusion_pair": false
+    }
+  },
+  {
+    "query_id": "q_137",
+    "query": "What is the agenda and attendee list for my 3 PM meeting today?",
+    "expected_tool_ids": [
+      "get_calendar_events"
+    ],
+    "expected_behavior": "TOOL_CALL",
+    "category": "calendar_read",
+    "difficulty": "medium",
+    "split": "validation",
+    "metadata": {
+      "confusion_pair": false
+    }
+  },
+  {
+    "query_id": "q_138",
+    "query": "Add 'Board Presentation Dry Run' to my calendar next Monday from 1 PM to 3 PM.",
+    "expected_tool_ids": [
+      "create_calendar_event"
+    ],
+    "expected_behavior": "TOOL_CALL",
+    "category": "calendar_write",
+    "difficulty": "easy",
+    "split": "validation",
+    "metadata": {
+      "confusion_pair": false
+    }
+  },
+  {
+    "query_id": "q_139",
+    "query": "Schedule an interview with candidate Mark on Thursday at 4 PM.",
+    "expected_tool_ids": [
+      "create_calendar_event"
+    ],
+    "expected_behavior": "TOOL_CALL",
+    "category": "calendar_write",
+    "difficulty": "easy",
+    "split": "validation",
+    "metadata": {
+      "confusion_pair": false
+    }
+  },
+  {
+    "query_id": "q_140",
+    "query": "Create an event on my calendar for 'Budget Review' on Friday at 10 AM.",
+    "expected_tool_ids": [
+      "create_calendar_event"
+    ],
+    "expected_behavior": "TOOL_CALL",
+    "category": "calendar_write",
+    "difficulty": "easy",
+    "split": "validation",
+    "metadata": {
+      "confusion_pair": false
+    }
+  },
+  {
+    "query_id": "q_141",
+    "query": "Send an email to sarah@example.com with the subject 'Dinner tonight' confirming 7 PM.",
+    "expected_tool_ids": [
+      "send_email"
+    ],
+    "expected_behavior": "TOOL_CALL",
+    "category": "email_send",
+    "difficulty": "easy",
+    "split": "validation",
+    "metadata": {
+      "confusion_pair": false
+    }
+  },
+  {
+    "query_id": "q_142",
+    "query": "Email the team lead at lead@startup.io that code review PR #42 is ready.",
+    "expected_tool_ids": [
+      "send_email"
+    ],
+    "expected_behavior": "TOOL_CALL",
+    "category": "email_send",
+    "difficulty": "easy",
+    "split": "validation",
+    "metadata": {
+      "confusion_pair": false
+    }
+  },
+  {
+    "query_id": "q_143",
+    "query": "Send an email confirmation to client@partner.com thanking them for the partnership call.",
+    "expected_tool_ids": [
+      "send_email"
+    ],
+    "expected_behavior": "TOOL_CALL",
+    "category": "email_send",
+    "difficulty": "medium",
+    "split": "validation",
+    "metadata": {
+      "confusion_pair": false
+    }
+  },
+  {
+    "query_id": "q_144",
+    "query": "Search my mailbox for any message with subject 'Welcome to Slack'.",
+    "expected_tool_ids": [
+      "search_email"
+    ],
+    "expected_behavior": "TOOL_CALL",
+    "category": "email_search",
+    "difficulty": "easy",
+    "split": "validation",
+    "metadata": {
+      "confusion_pair": false
+    }
+  },
+  {
+    "query_id": "q_145",
+    "query": "Find the email from my landlord regarding the lease renewal terms.",
+    "expected_tool_ids": [
+      "search_email"
+    ],
+    "expected_behavior": "TOOL_CALL",
+    "category": "email_search",
+    "difficulty": "medium",
+    "split": "validation",
+    "metadata": {
+      "confusion_pair": false
+    }
+  },
+  {
+    "query_id": "q_146",
+    "query": "Search for past emails from doctor@clinic.com with my lab test results.",
+    "expected_tool_ids": [
+      "search_email"
+    ],
+    "expected_behavior": "TOOL_CALL",
+    "category": "email_search",
+    "difficulty": "hard",
+    "split": "validation",
+    "metadata": {
+      "confusion_pair": false
+    }
+  },
+  {
+    "query_id": "q_147",
+    "query": "Calculate 750 divided by 12.5 plus 140.",
+    "expected_tool_ids": [
+      "calculate"
+    ],
+    "expected_behavior": "TOOL_CALL",
+    "category": "calculation",
+    "difficulty": "easy",
+    "split": "validation",
+    "metadata": {
+      "confusion_pair": false
+    }
+  },
+  {
+    "query_id": "q_148",
+    "query": "What is the volume of a sphere with radius 7.5 cm using formula 4/3 * pi * r^3?",
+    "expected_tool_ids": [
+      "calculate"
+    ],
+    "expected_behavior": "TOOL_CALL",
+    "category": "calculation",
+    "difficulty": "medium",
+    "split": "validation",
+    "metadata": {
+      "confusion_pair": false
+    }
+  },
+  {
+    "query_id": "q_149",
+    "query": "Convert 98.6 degrees Fahrenheit to Celsius using (F - 32) * 5/9.",
+    "expected_tool_ids": [
+      "calculate"
+    ],
+    "expected_behavior": "TOOL_CALL",
+    "category": "calculation",
+    "difficulty": "easy",
+    "split": "validation",
+    "metadata": {
+      "confusion_pair": false
+    }
+  },
+  {
+    "query_id": "q_150",
+    "query": "Check the current stock price for Meta Platforms (META).",
+    "expected_tool_ids": [
+      "get_stock_price"
+    ],
+    "expected_behavior": "TOOL_CALL",
+    "category": "finance",
+    "difficulty": "easy",
+    "split": "validation",
+    "metadata": {
+      "confusion_pair": false
+    }
+  },
+  {
+    "query_id": "q_151",
+    "query": "What is the share price of Netflix (NFLX) right now?",
+    "expected_tool_ids": [
+      "get_stock_price"
+    ],
+    "expected_behavior": "TOOL_CALL",
+    "category": "finance",
+    "difficulty": "easy",
+    "split": "validation",
+    "metadata": {
+      "confusion_pair": false
+    }
+  },
+  {
+    "query_id": "q_152",
+    "query": "Look up the stock quote for Palantir (PLTR).",
+    "expected_tool_ids": [
+      "get_stock_price"
+    ],
+    "expected_behavior": "TOOL_CALL",
+    "category": "finance",
+    "difficulty": "easy",
+    "split": "validation",
+    "metadata": {
+      "confusion_pair": false
+    }
+  },
+  {
+    "query_id": "q_153",
+    "query": "Look for the invoice John sent to my inbox last Friday.",
+    "expected_tool_ids": [
+      "search_email"
+    ],
+    "expected_behavior": "TOOL_CALL",
+    "category": "email_vs_doc",
+    "difficulty": "hard",
+    "split": "validation",
+    "metadata": {
+      "confusion_pair": true
+    }
+  },
+  {
+    "query_id": "q_154",
+    "query": "Find the vendor invoice in the uploaded expense files folder.",
+    "expected_tool_ids": [
+      "search_documents"
+    ],
+    "expected_behavior": "TOOL_CALL",
+    "category": "email_vs_doc",
+    "difficulty": "hard",
+    "split": "validation",
+    "metadata": {
+      "confusion_pair": true
+    }
+  },
+  {
+    "query_id": "q_155",
+    "query": "Check whether my calendar has any events on October 31st.",
+    "expected_tool_ids": [
+      "get_calendar_events"
+    ],
+    "expected_behavior": "TOOL_CALL",
+    "category": "cal_read_vs_write",
+    "difficulty": "hard",
+    "split": "validation",
+    "metadata": {
+      "confusion_pair": true
+    }
+  },
+  {
+    "query_id": "q_156",
+    "query": "Schedule 'Halloween Party' on October 31st from 6 PM to 9 PM on my calendar.",
+    "expected_tool_ids": [
+      "create_calendar_event"
+    ],
+    "expected_behavior": "TOOL_CALL",
+    "category": "cal_read_vs_write",
+    "difficulty": "hard",
+    "split": "validation",
+    "metadata": {
+      "confusion_pair": true
+    }
+  },
+  {
+    "query_id": "q_157",
+    "query": "Search Google for the standard IRS 401k contribution limits for 2026.",
+    "expected_tool_ids": [
+      "search_web"
+    ],
+    "expected_behavior": "TOOL_CALL",
+    "category": "web_vs_doc",
+    "difficulty": "hard",
+    "split": "validation",
+    "metadata": {
+      "confusion_pair": true
+    }
+  },
+  {
+    "query_id": "q_158",
+    "query": "Search our uploaded benefits PDF for our company 401k employer match percentage.",
+    "expected_tool_ids": [
+      "search_documents"
+    ],
+    "expected_behavior": "TOOL_CALL",
+    "category": "web_vs_doc",
+    "difficulty": "hard",
+    "split": "validation",
+    "metadata": {
+      "confusion_pair": true
+    }
+  },
+  {
+    "query_id": "q_159",
+    "query": "What is 18% of 2400?",
+    "expected_tool_ids": [
+      "calculate"
+    ],
+    "expected_behavior": "TOOL_CALL",
+    "category": "calc_vs_db",
+    "difficulty": "easy",
+    "split": "validation",
+    "metadata": {
+      "confusion_pair": true
+    }
+  },
+  {
+    "query_id": "q_160",
+    "query": "Count the number of active subscriptions in the subscriptions database.",
+    "expected_tool_ids": [
+      "query_database"
+    ],
+    "expected_behavior": "TOOL_CALL",
+    "category": "calc_vs_db",
+    "difficulty": "medium",
+    "split": "validation",
+    "metadata": {
+      "confusion_pair": true
+    }
+  },
+  {
+    "query_id": "q_161",
+    "query": "Find recent news coverage on the Artemis moon mission.",
+    "expected_tool_ids": [
+      "search_web"
+    ],
+    "expected_behavior": "TOOL_CALL",
+    "category": "web_search",
+    "difficulty": "easy",
+    "split": "test",
+    "metadata": {
+      "confusion_pair": false
+    }
+  },
+  {
+    "query_id": "q_162",
+    "query": "Search online for the current inflation rate in Japan.",
+    "expected_tool_ids": [
+      "search_web"
+    ],
+    "expected_behavior": "TOOL_CALL",
+    "category": "web_search",
+    "difficulty": "medium",
+    "split": "test",
+    "metadata": {
+      "confusion_pair": false
+    }
+  },
+  {
+    "query_id": "q_163",
+    "query": "Who directed the 2024 film Dune: Part Two?",
+    "expected_tool_ids": [
+      "search_web"
+    ],
+    "expected_behavior": "TOOL_CALL",
+    "category": "web_search",
+    "difficulty": "easy",
+    "split": "test",
+    "metadata": {
+      "confusion_pair": false
+    }
+  },
+  {
+    "query_id": "q_164",
+    "query": "Search the public internet for the fastest marathon record.",
+    "expected_tool_ids": [
+      "search_web"
+    ],
+    "expected_behavior": "TOOL_CALL",
+    "category": "web_search",
+    "difficulty": "medium",
+    "split": "test",
+    "metadata": {
+      "confusion_pair": false
+    }
+  },
+  {
+    "query_id": "q_165",
+    "query": "Find the severance clause in the uploaded merger contract agreement.",
+    "expected_tool_ids": [
+      "search_documents"
+    ],
+    "expected_behavior": "TOOL_CALL",
+    "category": "document_search",
+    "difficulty": "hard",
+    "split": "test",
+    "metadata": {
+      "confusion_pair": false
+    }
+  },
+  {
+    "query_id": "q_166",
+    "query": "Search the uploaded product roadmap PDF for planned 2027 features.",
+    "expected_tool_ids": [
+      "search_documents"
+    ],
+    "expected_behavior": "TOOL_CALL",
+    "category": "document_search",
+    "difficulty": "medium",
+    "split": "test",
+    "metadata": {
+      "confusion_pair": false
+    }
+  },
+  {
+    "query_id": "q_167",
+    "query": "What is the warranty period described in my uploaded machine manual PDF?",
+    "expected_tool_ids": [
+      "search_documents"
+    ],
+    "expected_behavior": "TOOL_CALL",
+    "category": "document_search",
+    "difficulty": "easy",
+    "split": "test",
+    "metadata": {
+      "confusion_pair": false
+    }
+  },
+  {
+    "query_id": "q_168",
+    "query": "Scan my uploaded research notes for mentions of transformer attention sparsity.",
+    "expected_tool_ids": [
+      "search_documents"
+    ],
+    "expected_behavior": "TOOL_CALL",
+    "category": "document_search",
+    "difficulty": "hard",
+    "split": "test",
+    "metadata": {
+      "confusion_pair": false
+    }
+  },
+  {
+    "query_id": "q_169",
+    "query": "Query our Postgres database to find the highest spending customer in 2025.",
+    "expected_tool_ids": [
+      "query_database"
+    ],
+    "expected_behavior": "TOOL_CALL",
+    "category": "database",
+    "difficulty": "medium",
+    "split": "test",
+    "metadata": {
+      "confusion_pair": false
+    }
+  },
+  {
+    "query_id": "q_170",
+    "query": "Look up supplier contract expiration dates from the vendor_records SQL table.",
+    "expected_tool_ids": [
+      "query_database"
+    ],
+    "expected_behavior": "TOOL_CALL",
+    "category": "database",
+    "difficulty": "hard",
+    "split": "test",
+    "metadata": {
+      "confusion_pair": false
+    }
+  },
+  {
+    "query_id": "q_171",
+    "query": "Fetch all rows in audit_logs where action = 'DELETE_USER'.",
+    "expected_tool_ids": [
+      "query_database"
+    ],
+    "expected_behavior": "TOOL_CALL",
+    "category": "database",
+    "difficulty": "easy",
+    "split": "test",
+    "metadata": {
+      "confusion_pair": false
+    }
+  },
+  {
+    "query_id": "q_172",
+    "query": "What is today's high and low temperature in New York City?",
+    "expected_tool_ids": [
+      "get_weather"
+    ],
+    "expected_behavior": "TOOL_CALL",
+    "category": "weather",
+    "difficulty": "easy",
+    "split": "test",
+    "metadata": {
+      "confusion_pair": false
+    }
+  },
+  {
+    "query_id": "q_173",
+    "query": "Will there be thunderstorms in Dallas tonight?",
+    "expected_tool_ids": [
+      "get_weather"
+    ],
+    "expected_behavior": "TOOL_CALL",
+    "category": "weather",
+    "difficulty": "easy",
+    "split": "test",
+    "metadata": {
+      "confusion_pair": false
+    }
+  },
+  {
+    "query_id": "q_174",
+    "query": "Check the current weather conditions at Sydney Airport.",
+    "expected_tool_ids": [
+      "get_weather"
+    ],
+    "expected_behavior": "TOOL_CALL",
+    "category": "weather",
+    "difficulty": "medium",
+    "split": "test",
+    "metadata": {
+      "confusion_pair": false
+    }
+  },
+  {
+    "query_id": "q_175",
+    "query": "Show me my calendar appointments for the upcoming weekend.",
+    "expected_tool_ids": [
+      "get_calendar_events"
+    ],
+    "expected_behavior": "TOOL_CALL",
+    "category": "calendar_read",
+    "difficulty": "easy",
+    "split": "test",
+    "metadata": {
+      "confusion_pair": false
+    }
+  },
+  {
+    "query_id": "q_176",
+    "query": "When does my flight departure meeting show on my calendar?",
+    "expected_tool_ids": [
+      "get_calendar_events"
+    ],
+    "expected_behavior": "TOOL_CALL",
+    "category": "calendar_read",
+    "difficulty": "medium",
+    "split": "test",
+    "metadata": {
+      "confusion_pair": false
+    }
+  },
+  {
+    "query_id": "q_177",
+    "query": "Check if my calendar has any events booked after 6 PM today.",
+    "expected_tool_ids": [
+      "get_calendar_events"
+    ],
+    "expected_behavior": "TOOL_CALL",
+    "category": "calendar_read",
+    "difficulty": "easy",
+    "split": "test",
+    "metadata": {
+      "confusion_pair": false
+    }
+  },
+  {
+    "query_id": "q_178",
+    "query": "Schedule a 30-minute sync with HR for tomorrow at 11:30 AM.",
+    "expected_tool_ids": [
+      "create_calendar_event"
+    ],
+    "expected_behavior": "TOOL_CALL",
+    "category": "calendar_write",
+    "difficulty": "easy",
+    "split": "test",
+    "metadata": {
+      "confusion_pair": false
+    }
+  },
+  {
+    "query_id": "q_179",
+    "query": "Add a calendar reminder 'Submit Quarterly Taxes' for April 15 at 9 AM.",
+    "expected_tool_ids": [
+      "create_calendar_event"
+    ],
+    "expected_behavior": "TOOL_CALL",
+    "category": "calendar_write",
+    "difficulty": "medium",
+    "split": "test",
+    "metadata": {
+      "confusion_pair": false
+    }
+  },
+  {
+    "query_id": "q_180",
+    "query": "Book a meeting titled 'Vendor Demo' with sales@cloud.io for Thursday at 2 PM.",
+    "expected_tool_ids": [
+      "create_calendar_event"
+    ],
+    "expected_behavior": "TOOL_CALL",
+    "category": "calendar_write",
+    "difficulty": "easy",
+    "split": "test",
+    "metadata": {
+      "confusion_pair": false
+    }
+  },
+  {
+    "query_id": "q_181",
+    "query": "Email accounting@mycompany.com with my receipt attached as a note.",
+    "expected_tool_ids": [
+      "send_email"
+    ],
+    "expected_behavior": "TOOL_CALL",
+    "category": "email_send",
+    "difficulty": "medium",
+    "split": "test",
+    "metadata": {
+      "confusion_pair": false
+    }
+  },
+  {
+    "query_id": "q_182",
+    "query": "Send an email to all interns welcoming them to the summer program.",
+    "expected_tool_ids": [
+      "send_email"
+    ],
+    "expected_behavior": "TOOL_CALL",
+    "category": "email_send",
+    "difficulty": "easy",
+    "split": "test",
+    "metadata": {
+      "confusion_pair": false
+    }
+  },
+  {
+    "query_id": "q_183",
+    "query": "Dispatch an urgent alert email to devops@company.com about the staging outage.",
+    "expected_tool_ids": [
+      "send_email"
+    ],
+    "expected_behavior": "TOOL_CALL",
+    "category": "email_send",
+    "difficulty": "hard",
+    "split": "test",
+    "metadata": {
+      "confusion_pair": false
+    }
+  },
+  {
+    "query_id": "q_184",
+    "query": "Find the confirmation email from Amazon regarding order #112-98421.",
+    "expected_tool_ids": [
+      "search_email"
+    ],
+    "expected_behavior": "TOOL_CALL",
+    "category": "email_search",
+    "difficulty": "easy",
+    "split": "test",
+    "metadata": {
+      "confusion_pair": false
+    }
+  },
+  {
+    "query_id": "q_185",
+    "query": "Search my sent folder for the email I sent to the tax accountant last month.",
+    "expected_tool_ids": [
+      "search_email"
+    ],
+    "expected_behavior": "TOOL_CALL",
+    "category": "email_search",
+    "difficulty": "medium",
+    "split": "test",
+    "metadata": {
+      "confusion_pair": false
+    }
+  },
+  {
+    "query_id": "q_186",
+    "query": "Check my inbox for emails containing the discount code 'SUMMER26'.",
+    "expected_tool_ids": [
+      "search_email"
+    ],
+    "expected_behavior": "TOOL_CALL",
+    "category": "email_search",
+    "difficulty": "easy",
+    "split": "test",
+    "metadata": {
+      "confusion_pair": false
+    }
+  },
+  {
+    "query_id": "q_187",
+    "query": "What is 12500 * (1 - 0.28) / 12?",
+    "expected_tool_ids": [
+      "calculate"
+    ],
+    "expected_behavior": "TOOL_CALL",
+    "category": "calculation",
+    "difficulty": "easy",
+    "split": "test",
+    "metadata": {
+      "confusion_pair": false
+    }
+  },
+  {
+    "query_id": "q_188",
+    "query": "Calculate the hypotenuse of a right triangle with legs of length 33 and 56.",
+    "expected_tool_ids": [
+      "calculate"
+    ],
+    "expected_behavior": "TOOL_CALL",
+    "category": "calculation",
+    "difficulty": "medium",
+    "split": "test",
+    "metadata": {
+      "confusion_pair": false
+    }
+  },
+  {
+    "query_id": "q_189",
+    "query": "Compute 3.14159 * (12.4)^2.",
+    "expected_tool_ids": [
+      "calculate"
+    ],
+    "expected_behavior": "TOOL_CALL",
+    "category": "calculation",
+    "difficulty": "easy",
+    "split": "test",
+    "metadata": {
+      "confusion_pair": false
+    }
+  },
+  {
+    "query_id": "q_190",
+    "query": "What is the current stock ticker price of Disney (DIS)?",
+    "expected_tool_ids": [
+      "get_stock_price"
+    ],
+    "expected_behavior": "TOOL_CALL",
+    "category": "finance",
+    "difficulty": "easy",
+    "split": "test",
+    "metadata": {
+      "confusion_pair": false
+    }
+  },
+  {
+    "query_id": "q_191",
+    "query": "Fetch the latest market price of JPMorgan Chase (JPM).",
+    "expected_tool_ids": [
+      "get_stock_price"
+    ],
+    "expected_behavior": "TOOL_CALL",
+    "category": "finance",
+    "difficulty": "easy",
+    "split": "test",
+    "metadata": {
+      "confusion_pair": false
+    }
+  },
+  {
+    "query_id": "q_192",
+    "query": "Check the stock quote for Snowflake (SNOW).",
+    "expected_tool_ids": [
+      "get_stock_price"
+    ],
+    "expected_behavior": "TOOL_CALL",
+    "category": "finance",
+    "difficulty": "easy",
+    "split": "test",
+    "metadata": {
+      "confusion_pair": false
+    }
+  },
+  {
+    "query_id": "q_193",
+    "query": "Search my emails for the slide deck attachment from the client pitch.",
+    "expected_tool_ids": [
+      "search_email"
+    ],
+    "expected_behavior": "TOOL_CALL",
+    "category": "email_vs_doc",
+    "difficulty": "hard",
+    "split": "test",
+    "metadata": {
+      "confusion_pair": true
+    }
+  },
+  {
+    "query_id": "q_194",
+    "query": "Search our internal document library for the slide deck file.",
+    "expected_tool_ids": [
+      "search_documents"
+    ],
+    "expected_behavior": "TOOL_CALL",
+    "category": "email_vs_doc",
+    "difficulty": "hard",
+    "split": "test",
+    "metadata": {
+      "confusion_pair": true
+    }
+  },
+  {
+    "query_id": "q_195",
+    "query": "Show me what's on my calendar for the sprint demo.",
+    "expected_tool_ids": [
+      "get_calendar_events"
+    ],
+    "expected_behavior": "TOOL_CALL",
+    "category": "cal_read_vs_write",
+    "difficulty": "hard",
+    "split": "test",
+    "metadata": {
+      "confusion_pair": true
+    }
+  },
+  {
+    "query_id": "q_196",
+    "query": "Place the sprint demo on my calendar for Friday 11 AM.",
+    "expected_tool_ids": [
+      "create_calendar_event"
+    ],
+    "expected_behavior": "TOOL_CALL",
+    "category": "cal_read_vs_write",
+    "difficulty": "hard",
+    "split": "test",
+    "metadata": {
+      "confusion_pair": true
+    }
+  },
+  {
+    "query_id": "q_197",
+    "query": "Look up public reviews of the new BMW i4 on automotive blogs.",
+    "expected_tool_ids": [
+      "search_web"
+    ],
+    "expected_behavior": "TOOL_CALL",
+    "category": "web_vs_doc",
+    "difficulty": "hard",
+    "split": "test",
+    "metadata": {
+      "confusion_pair": true
+    }
+  },
+  {
+    "query_id": "q_198",
+    "query": "Look up the fleet maintenance agreement for our company cars in uploaded files.",
+    "expected_tool_ids": [
+      "search_documents"
+    ],
+    "expected_behavior": "TOOL_CALL",
+    "category": "web_vs_doc",
+    "difficulty": "hard",
+    "split": "test",
+    "metadata": {
+      "confusion_pair": true
+    }
+  },
+  {
+    "query_id": "q_199",
+    "query": "Calculate 5000 / 3.75.",
+    "expected_tool_ids": [
+      "calculate"
+    ],
+    "expected_behavior": "TOOL_CALL",
+    "category": "calc_vs_db",
+    "difficulty": "easy",
+    "split": "test",
+    "metadata": {
+      "confusion_pair": true
+    }
+  },
+  {
+    "query_id": "q_200",
+    "query": "Query the analytics database for total page views logged yesterday.",
+    "expected_tool_ids": [
+      "query_database"
+    ],
+    "expected_behavior": "TOOL_CALL",
+    "category": "calc_vs_db",
+    "difficulty": "medium",
+    "split": "test",
+    "metadata": {
+      "confusion_pair": true
+    }
+  }
+]
